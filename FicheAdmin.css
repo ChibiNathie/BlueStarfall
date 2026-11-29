@@ -123,7 +123,7 @@
     border:5px solid var(--neutralDark);
 }
 
-.FooPaI:hover {
+.FootPart a:hover {
     opacity: 1;
     transition: 400ms;
 }
