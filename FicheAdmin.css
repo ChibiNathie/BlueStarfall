@@ -141,7 +141,7 @@ a[data-title] {
 a[data-title]::after {
   content: attr(data-title); /* Pulls text from the HTML attribute */
   position: absolute;
-  bottom: 75%; /* Positions it above the link */
+  bottom: 85%; /* Positions it above the link */
   left: 50%;
   transform: translateX(-50%);
   
