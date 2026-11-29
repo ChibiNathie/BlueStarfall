@@ -114,13 +114,16 @@
     display: flex;
     gap: 10px;
     margin-top: 10px;
-    opacity: 0.7;
-    transition: 700ms;
     justify-content: center;
 }
 
 .FooPaI {
     border:5px solid var(--neutralDark);
+}
+
+.FootPart a {
+    opacity: 0.7;
+    transition: 700ms;
 }
 
 .FootPart a:hover {
