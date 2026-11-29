@@ -100,3 +100,39 @@
   border:1px solid var(--MCo);
   border-radius:5px;
 }
+
+
+/* CODE POUR LES PARTENAIRES FOOTER */
+
+/* 1. Make the link the positioning anchor */
+a[data-title] {
+  position: relative;
+}
+
+/* 2. Style the hidden tooltip using ::after */
+a[data-title]::after {
+  content: attr(data-title); /* Pulls text from the HTML attribute */
+  position: absolute;
+  bottom: 125%; /* Positions it above the link */
+  left: 50%;
+  transform: translateX(-50%);
+  
+  /* Custom visual styling */
+  background-color: #222;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  white-space: nowrap;
+  
+  /* Hide by default */
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+/* 3. Reveal on hover or keyboard focus */
+a[data-title]:hover::after,
+a[data-title]:focus::after {
+  opacity: 1;
+}
