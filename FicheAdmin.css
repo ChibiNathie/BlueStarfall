@@ -118,12 +118,15 @@ a[data-title]::after {
   transform: translateX(-50%);
   
   /* Custom visual styling */
-  background-color: #222;
-  color: #fff;
+  background-color: var(--neutral);
+  border:2px solid var(--neutralDarker);
   padding: 6px 10px;
   border-radius: 4px;
   font-size: 0.85rem;
   white-space: nowrap;
+  font-family:var(--f3);
+  font-size:12px;
+  letter-spacing:-1px;
   
   /* Hide by default */
   opacity: 0;
