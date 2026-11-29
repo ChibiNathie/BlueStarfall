@@ -1,0 +1,98 @@
+/* CODE BY NATHIE */
+
+
+/* Fiche validation de fiche de présentation */
+    
+.BSVaFi {
+  width:450px;
+  box-sizing:border-box;
+  margin:auto;
+}
+
+.BSVaFiTop {
+  display:flex;
+  gap:20px;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.BSVaFiGrats {
+  font-family:var(--f2);
+  font-size:30px;
+}
+
+.BSVaFiLogoImg {
+  object-fit:cover;
+  object-position:center;
+  width:70px;
+  height:70px;
+}
+
+.BSVaFiR2 {
+  display:flex;
+  padding:10px;
+  border-radius:5px;
+  background:var(--neutralDark);
+  margin:10px 0;
+}
+
+.BSVaFiGifImg {
+  object-fit:cover;
+  object-position:center;
+  width:100px;
+  height:100px;
+  border:1px solid var(--neutral);
+  border-radius:5px 0 0 5px;
+}
+
+.BSVaFiGJ {
+  background:var(--neutral);
+  padding:10px;
+  width:100%;
+  height:82px;
+  overflow:auto;
+}
+
+.BSVaFiGJTi {
+  font-family:var(--f3);
+  letter-spacing:1px;
+  border-bottom:1px dotted var(--SCo);
+  margin-bottom:10px;
+}
+
+.BSVaFiMessGe {
+  text-align:justify;
+  padding:0 10px;
+  margin:0 10px;
+}
+
+.BSVaFiMessG1 {border-left:5px solid var(--Gr1);}
+.BSVaFiMessG2 {border-left:5px solid var(--Gr2);}
+.BSVaFiMessG3 {border-left:5px solid var(--Gr3);}
+.BSVaFiMessG4 {border-left:5px solid var(--Gr4);}
+
+.BSVaFiLi {
+  margin-top:20px;
+  display:flex;
+  gap:10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.BSVaFiLi a {
+  text-decoration:none;
+  width:fit-content;
+  padding:5px 10px;
+  background:var(--neutralDark);
+  color:var(--textColor);
+  border:1px solid var(--neutralDarker);
+  border-radius:5px;
+}
+
+.BSVaFiLi a:hover {
+  text-decoration:none;
+  background:var(--Gra2);
+  color:var(--Whi);
+  border:1px solid var(--MCo);
+  border-radius:5px;
+}
