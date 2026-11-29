@@ -112,9 +112,10 @@
 
 .FootPart {
     display: flex;
-    gap: 10px;
+    gap: 5px;
     margin-top: 10px;
     justify-content: center;
+    flex-wrap: wrap;
 }
 
 .FooPaI {
