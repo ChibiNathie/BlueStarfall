@@ -188,3 +188,54 @@ a[data-title]:focus::after {
     transform: rotate(3deg);
     border: 1px solid var(--neutral);
 }
+
+
+/* Fiche Intervention PNJ */
+
+.BSFiPNJ {
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+    background: var(--neutralDark);
+    border-radius: 10px;
+    border: 1px solid var(--neutralDarker);
+}
+
+.BSFiPNJVa {
+    height: 158px;
+}
+
+.BSFiPNJVava {
+    width: 100px;
+    height: 156px;
+    border-radius: 5px;
+    background: var(--Gra1);
+    padding: 3px;
+}
+
+.BSFiPNJIn {
+    width: 100%;
+}
+
+.BSFiPNJInNa {
+    border-bottom: 1px solid var(--MCo);
+    margin-left: -20px;
+    padding-left: 20px;
+    font-weight: 600;
+    font-family: var(--f2);
+    font-size: 26px;
+    line-height: 1;
+    margin-bottom: 5px;
+    width: fit-content;
+}
+
+.BSFiPNJInSe {
+    font-size: 12px;
+}
+
+.BSFiPNJInDes {
+    margin-top: 10px;
+    font-size: 12px;
+    height: 64px;
+    overflow: auto;
+}
