@@ -278,9 +278,9 @@ a[data-title]:focus::after {
 
 .BSMCOA {
     margin-top: 10px;
-    display: grid;
-    column-count: 3;
     font-size: 12px;
     height: 45px;
     overflow: auto;
+    width: 440px;
+    columns: 2;
 }
