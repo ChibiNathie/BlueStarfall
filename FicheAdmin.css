@@ -239,3 +239,48 @@ a[data-title]:focus::after {
     height: 64px;
     overflow: auto;
 }
+
+
+
+/* Liste de MC */
+
+.BSMCLi {
+    display: grid;
+    gap: 20px;
+    grid-auto-flow: column;
+    justify-content: start;
+    padding: 5px;
+    background: var(--neutralDark);
+    border: 1px solid var(--neutralDarker);
+    margin-bottom: 20px;
+}
+
+.BSMCVa {
+    height: 100px;
+}
+
+.BSMCImg {
+    height: 100px;
+    width: 100px;
+    padding: 5px;
+    background: var(--Gra1);
+}
+
+.BSMCMA {
+    font-family: var(--f3);
+    font-size: 16px;
+    background: var(--neutralDarker);
+    padding: 5px 30px;
+    margin-left: -20px;
+    margin-top: 5px;
+    border-radius: 0 5px 5px 0;
+}
+
+.BSMCOA {
+    margin-top: 10px;
+    display: grid;
+    column-count: 3;
+    font-size: 12px;
+    height: 45px;
+    overflow: auto;
+}
