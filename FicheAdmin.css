@@ -284,3 +284,32 @@ a[data-title]:focus::after {
     width: 440px;
     columns: 2;
 }
+
+
+.BSMCImgGr1 {
+    height: 100px;
+    width: 100px;
+    padding: 5px;
+    background: var(--Gr1);
+}
+
+.BSMCImgGr2 {
+    height: 100px;
+    width: 100px;
+    padding: 5px;
+    background: var(--Gr2);
+}
+
+.BSMCImgGr3 {
+    height: 100px;
+    width: 100px;
+    padding: 5px;
+    background: var(--Gr3);
+}
+
+.BSMCImgGr4 {
+    height: 100px;
+    width: 100px;
+    padding: 5px;
+    background: var(--Gr4);
+}
